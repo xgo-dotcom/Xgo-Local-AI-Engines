@@ -1,6 +1,6 @@
 # Xgo Local AI Engines — API Guide
 
-**Version: 1.3.2 — December 2026**
+**Version: v1000.0 — December 2026**
 
 This guide itself makes **one** live connection, and only when you
 start it: the My setup page calls Ollama on your own computer at

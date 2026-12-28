@@ -3,8 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Xgo Local AI Engines — Which One Should You Use?</title>
-<!-- Xgo Local AI Engines v1.3.2 — single file, no external requests except a local Ollama check you start yourself -->
+<meta name="version" content="1000.0">
+<title>Xgo Local AI Engines v1000.0 — Which One Should You Use?</title>
+<!-- Xgo Local AI Engines v1000.0 — single file, no external requests except a local Ollama check you start yourself -->
 <style>
 :root{--navy:#14365d;--teal:#0f766e;--teal-dark:#0b5e57;--gold:#f5b301;--bg:#f4f6f8;--text:#1b2a3a;--muted:#5a6b7c;--border:#d8e0e8}
 *{box-sizing:border-box}
@@ -52,14 +53,74 @@ a{color:var(--teal-dark)}
 .muted{color:var(--muted);font-size:16px}
 code{background:#eef3f6;border-radius:4px;padding:1px 5px}
 </style>
+
+<style id="xgo-spec-v1000">
+/* Xgo new specifications v1000.0 (28 Dec 2026): left scrolling icon rail,
+   phone-first, no horizontal overflow, dark terminal rail/banner. */
+html,body{overflow-x:hidden;max-width:100%}
+*,*::before,*::after{box-sizing:border-box}
+body{padding-left:56px}
+img,video,canvas,svg,table,pre{max-width:100%}
+pre{overflow-x:auto}
+.bottom-nav{left:56px}
+.xgo-rail{position:fixed;left:0;top:0;bottom:0;width:56px;z-index:999;
+  display:flex;flex-direction:column;align-items:stretch;gap:4px;
+  padding:8px 4px calc(8px + env(safe-area-inset-bottom));
+  overflow-y:auto;overflow-x:hidden;scrollbar-width:thin;
+  background:#0b1220;color:#dbeafe;border-right:1px solid #1e3a5f;
+  font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.xgo-rail-brand{font-size:9px;font-weight:800;letter-spacing:.08em;text-align:center;
+  color:#4ade80;padding:2px 0 6px;line-height:1.3;overflow-wrap:anywhere}
+.xgo-rail-btn{appearance:none;border:1px solid transparent;background:transparent;
+  color:#dbeafe;cursor:pointer;border-radius:10px;min-height:48px;width:100%;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;
+  padding:5px 1px;font:inherit}
+.xgo-rail-btn .xgo-rail-icon{font-size:18px;line-height:1}
+.xgo-rail-btn .xgo-rail-label{font-size:8.5px;line-height:1.15;text-align:center;overflow-wrap:anywhere}
+.xgo-rail-btn:hover{background:#16263f}
+.xgo-rail-btn.active,.xgo-rail-btn[aria-current="page"]{background:#123524;border-color:#22c55e;color:#fff}
+.xgo-rail-btn:focus-visible{outline:3px solid #4ade80;outline-offset:1px}
+.xgo-spec-banner{margin:12px auto;max-width:1080px;width:calc(100% - 24px);
+  background:#0b1220;color:#e6edf5;border:1px solid #1e3a5f;border-left:4px solid #22c55e;
+  border-radius:12px;padding:12px 14px;line-height:1.5;overflow-wrap:anywhere;
+  font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:14px}
+.xgo-spec-banner strong{color:#4ade80}
+.xgo-spec-banner p{margin:4px 0}
+@media (max-width:480px){
+  body{padding-left:52px}
+  .bottom-nav{left:52px}
+  .xgo-rail{width:52px}
+  .xgo-spec-banner{width:calc(100% - 16px);margin:8px auto;font-size:13.5px;padding:10px 12px}
+}
+@media (prefers-reduced-motion:reduce){
+  .xgo-rail-btn{transition:none}
+  html{scroll-behavior:auto}
+}
+@media print{.xgo-rail{display:none}body{padding-left:0}.bottom-nav{left:0}}
+</style>
 </head>
 <body>
+
+<nav class="xgo-rail" id="xgo-rail" aria-label="Xgo icon rail">
+<div class="xgo-rail-brand">XGO<br>v1000.0</div>
+<button type="button" class="xgo-rail-btn" data-rail-page="home" aria-label="Open Home" title="Open Home"><span class="xgo-rail-icon" aria-hidden="true">⌂</span><span class="xgo-rail-label">Home</span></button>
+<button type="button" class="xgo-rail-btn" data-rail-page="stack" aria-label="Open The 5 layers" title="Open The 5 layers"><span class="xgo-rail-icon" aria-hidden="true">▦</span><span class="xgo-rail-label">Layers</span></button>
+<button type="button" class="xgo-rail-btn" data-rail-page="engines" aria-label="Open Engines" title="Open Engines"><span class="xgo-rail-icon" aria-hidden="true">⚙</span><span class="xgo-rail-label">Engines</span></button>
+<button type="button" class="xgo-rail-btn" data-rail-page="compare" aria-label="Open Compare" title="Open Compare"><span class="xgo-rail-icon" aria-hidden="true">▤</span><span class="xgo-rail-label">Compare</span></button>
+<button type="button" class="xgo-rail-btn" data-rail-page="chooser" aria-label="Open Chooser" title="Open Chooser"><span class="xgo-rail-icon" aria-hidden="true">◎</span><span class="xgo-rail-label">Chooser</span></button>
+<button type="button" class="xgo-rail-btn" data-rail-page="setup" aria-label="Open My setup" title="Open My setup"><span class="xgo-rail-icon" aria-hidden="true">✓</span><span class="xgo-rail-label">Setup</span></button>
+<button type="button" class="xgo-rail-btn" data-rail-page="cases" aria-label="Open Use cases" title="Open Use cases"><span class="xgo-rail-icon" aria-hidden="true">◈</span><span class="xgo-rail-label">Cases</span></button>
+<button type="button" class="xgo-rail-btn" data-rail-page="help" aria-label="Open Help" title="Open Help"><span class="xgo-rail-icon" aria-hidden="true">?</span><span class="xgo-rail-label">Help</span></button>
+<button type="button" class="xgo-rail-btn" data-rail-scroll="xgo-spec" aria-label="Show honest limits and privacy" title="Show honest limits and privacy"><span class="xgo-rail-icon" aria-hidden="true">i</span><span class="xgo-rail-label">Limits</span></button>
+</nav>
 <div class="wrap">
 <header>
 <div class="brand">XGO &bull; AUSTRALIA</div>
-<h1>Local AI Engines — Which One Should You Use?<span class="version-badge">v1.3.2</span></h1>
+<h1>Local AI Engines — Which One Should You Use?<span class="version-badge">v1000.0</span></h1>
 <p>Every local AI engine, explained in plain words. Pick the right one for your computer, your users, and your job.</p>
 </header>
+<section class="xgo-spec-banner" id="xgo-spec" aria-label="Version, honest limits and privacy"><p><strong>Xgo Local AI Engines · v1000.0</strong> — new specifications: left scrolling icon rail, phone-first layout, everything in line.</p><p><strong>Honest limits:</strong> a plain-words guide and chooser only — it does not install any engine, includes no model files and no API keys, and does no real network viewing, monitoring or blocking and no facial recognition. Speed and fit depend on your hardware and model.</p><p><strong>Local / offline privacy:</strong> the guide works offline in your browser and sends nothing anywhere; the only network check is the My setup Ollama check you start yourself, which talks only to Ollama on your own computer (localhost) and nothing leaves your computer.</p></section>
+
 <nav id="nav">
 <button type="button" data-page="home" class="active">Home</button>
 <button type="button" data-page="stack">The 5 layers</button>
@@ -215,7 +276,7 @@ code{background:#eef3f6;border-radius:4px;padding:1px 5px}
 </div>
 </section>
 </main>
-<footer>Xgo Local AI Engines v1.3.2 &bull; US$49 one-off &bull; Bring your own Ollama model</footer>
+<footer>Xgo Local AI Engines v1000.0 &bull; US$49 one-off &bull; Bring your own Ollama model</footer>
 </div>
 <script>
 var engines=[
@@ -362,6 +423,56 @@ document.getElementById("resetChooserBtn").addEventListener("click",function(){
   document.getElementById("skill").selectedIndex=0;
   document.getElementById("chooserResult").innerHTML="";
 });
+</script>
+
+<script id="xgo-spec-v1000-js">
+/* Xgo new specifications v1000.0: left icon rail wiring. Every rail button
+   either opens an existing page (by clicking that page's real nav control),
+   scrolls to an existing section, or clicks an existing in-app button.
+   No network calls are made here. */
+(function () {
+  "use strict";
+  var btns = Array.prototype.slice.call(document.querySelectorAll(".xgo-rail-btn"));
+  function mark(btn) {
+    btns.forEach(function (b) {
+      b.classList.toggle("active", b === btn);
+      if (b === btn) b.setAttribute("aria-current", "page");
+      else b.removeAttribute("aria-current");
+    });
+  }
+  btns.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      mark(btn);
+      var page = btn.getAttribute("data-rail-page");
+      var scrollId = btn.getAttribute("data-rail-scroll");
+      var clickId = btn.getAttribute("data-rail-click");
+      if (clickId) {
+        var c = document.getElementById(clickId);
+        if (c) { c.click(); return; }
+      }
+      if (page) {
+        var nav = document.querySelector(
+          '#mainNav button[data-page="' + page + '"], #nav button[data-page="' + page +
+          '"], .site-nav a[data-page="' + page + '"], a[data-page="' + page +
+          '"], button[data-page="' + page + '"]');
+        if (nav) { nav.click(); return; }
+        scrollId = scrollId || page;
+      }
+      if (scrollId) {
+        var el = document.getElementById(scrollId);
+        if (el) {
+          try {
+            if (typeof el.scrollIntoView === "function") {
+              el.scrollIntoView({ behavior: "smooth", block: "start" });
+            }
+          } catch (e) { /* older browsers: section is still reachable by scrolling */ }
+          return;
+        }
+      }
+      try { window.scrollTo(0, 0); } catch (e) {}
+    });
+  });
+})();
 </script>
 </body>
 </html>

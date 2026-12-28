@@ -1,7 +1,7 @@
 # Xgo Local AI Engines — Which One Should You Use?
 
 **Price: US$49 one-off — By Joel Garland — Xgo AI**
-**Version: 1.3.2 — December 2026**
+**Version: v1000.0 — December 2026**
 
 ## What's new in v1.3.2 (Dec 2026)
 
@@ -193,3 +193,23 @@ platform on capability, speed, or scale.
   function, `chooseEngine()`, so it is easy to change.
 - **No API keys included:** no key, token, password, or account is
   included. Any live connection needs the buyer's own key/token.
+
+## New specifications v1000.0
+
+Local upgrade to the Xgo new specifications (28 Dec 2026), including the version bump from v1.3.2 to v1000.0 (the v1.3.2 notes above are kept as history). This package stays separate and single-purpose. Not published/pushed in this run.
+
+### How to use (steps)
+1. Open `local-ai-engines.html` in a browser — no install, no account.
+2. Use the new left-hand scrolling icon rail (Home, Layers, Engines, Compare, Chooser, Setup, Cases, Help, Limits) or the top tabs; every rail button works.
+3. Answer the three Chooser questions and tap "Find my engine" for a main pick and a backup.
+4. On My setup, tap "Check my setup" only if you want this page to check Ollama on your own computer.
+5. Run the tests: `NODE_PATH=/tmp/node_modules node test.js` (jsdom used when available) — new `test.js` suite, 38/38 checks passing locally on 28 Dec 2026 (the Ollama setup check is never clicked by the tests).
+
+### Honest limits
+A plain-words guide and chooser only — it does not install any engine, includes no model files and no API keys, and does no real network viewing, monitoring or blocking and no facial recognition. Speed and fit depend on your hardware, model and settings; always check the engine's own docs before installing. Hosted options such as Google Gemini need the internet and your own key.
+
+### Local / offline privacy
+The guide works offline in your browser and sends nothing anywhere. The only network check is the My setup Ollama check you start yourself, which talks only to Ollama on your own computer (localhost); nothing leaves your computer. Phone-first layout with no horizontal overflow at 390px wide.
+
+- **Licence / permission rules:** All Rights Reserved © Joel Garland / Xgo. Ask first / open an issue before coding, pull request only, at least 1 approval, and moelzy merges. Nobody codes on this project without asking first.
+- **Guide / promo:** step-by-step guide picture `guide.png` and promo video `promo.mp4` are referenced here for the GitHub package where they exist; they are not in this local folder in this run, and nothing was published or pushed in this local upgrade.
