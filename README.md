@@ -1,6 +1,6 @@
 # Xgo Local AI Engines — Which One Should You Use?
 
-**Price: US$49 one-off — By Joel Garland — Xgo AI**
+**Price: US$49 subscription — By Joel Garland — Xgo AI**
 **Version: v1000.0 — December 2026**
 
 ## What's new in v1.3.2 (Dec 2026)
@@ -101,7 +101,7 @@ No Gemini 5 exists as of Dec 2026 — latest is Gemini 3.8 Flash / Gemini 3 Pro.
 Honest limits: this guide does **not** beat Gemini on raw capability,
 model size, or scale. Gemini is a far bigger system. Xgo wins on
 being small, simple, readable, and yours — an offline guide, a
-one-off price, no subscription — and on telling you plainly which
+subscription price, subscription only — and on telling you plainly which
 option is local and which is hosted. Live Gemini answers cost
 whatever Google charges under your account, and they need the
 internet; everything else in this guide works offline.
@@ -160,7 +160,7 @@ No setup, no account, no key. It works offline.
 
 - **Simple:** one file a buyer can read, open, and use. No install,
   no hidden service, no 100-file setup.
-- **Offline, no subscription:** works with no account, no API key, and
+- **Offline, subscription only:** works with no account, no API key, and
   no internet connection. One-off price, no monthly fee.
 - **Yours to keep:** the file is the buyer's to run and change.
 - **Honest limits, in writing:** this file says what it does not do.
@@ -213,3 +213,12 @@ The guide works offline in your browser and sends nothing anywhere. The only net
 
 - **Licence / permission rules:** All Rights Reserved © Joel Garland / Xgo. Ask first / open an issue before coding, pull request only, at least 1 approval, and moelzy merges. Nobody codes on this project without asking first.
 - **Guide / promo:** step-by-step guide picture `guide.png` and promo video `promo.mp4` are referenced here for the GitHub package where they exist; they are not in this local folder in this run, and nothing was published or pushed in this local upgrade.
+
+## 👑 Subscribe — A$20/month (Stripe or PayPal, subscription only)
+
+- **Subscribe with Stripe — A$20/month:** live now — [subscribe safely on Stripe](https://buy.stripe.com/7sY14nbvdgUp8IebJM33W00) (pay only on Stripe checkout).
+- **Subscribe with PayPal — A$20/month:** checkout being set up by the owner (not live yet, no payment taken here).
+- Subscription only — no one-off purchase. Software package + app included; cancel any time with Stripe (or PayPal once live).
+- Pay only on Stripe or PayPal checkout — never by bank transfer, gift card or code. No card details are entered in this app.
+- PayPal subscription checkout is still being set up by the owner; the Stripe link above is the live checkout. Owner bank/tax setup stays inside Stripe/PayPal only — never in chat or this repo.
+
